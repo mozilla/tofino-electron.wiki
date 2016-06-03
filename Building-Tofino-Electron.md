@@ -3,14 +3,18 @@
 ## Windows
 * Visual Studio 2015
 * Python 2.7
+* Node 6
 
 You must run the scripts below from a Visual Studio command prompt in the architecture you wish to build for.
 
 ## Linux
 * yasm
+* Node 6
 
 ## OSX
+* XCode
 * yasm
+* Node 6
 
 # Updating to a newer electron
 
