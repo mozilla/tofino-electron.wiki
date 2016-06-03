@@ -11,6 +11,8 @@ You must run the scripts below from a Visual Studio command prompt in the archit
 * yasm
 * Node 6
 
+Note that there is a [docker image](https://hub.docker.com/r/mossop/electron-build/) that entirely automates this process.
+
 ## OSX
 * XCode
 * yasm
