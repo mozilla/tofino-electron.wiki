@@ -1,0 +1,35 @@
+# Build prerequisites
+
+## Windows
+* Visual Studio 2015
+* Python 2.7
+
+You must run the scripts below from a Visual Studio command prompt in the architecture you wish to build for.
+
+## Linux
+* yasm
+
+## OSX
+* yasm
+
+# Updating to a newer electron
+
+    git checkout tofino
+    git rebase v1.x.x
+    script/update-ffmpeg.sh
+
+At this point there will be files modified in `vendor/ffmpeg`. Inspect any added files for undesired codecs. Any files not needed for the build to complete should be removed. Once the build is completing commit the new ffmpeg code and force push the tofino branch back to github.
+
+# Building
+
+Building all of the pieces is straightforward:
+
+    python script/tofinobuild.py
+
+Unfortunately the bootstrap process that Electron uses downloads a LOT of things and fails frequently. You have to start again if a download times out. If the build fails you can manually run the build script, look in the python code to see what to do.
+
+If you want to upload the results to S3 then you need to set `ELECTRON_S3_BUCKET`, `ELECTRON_S3_ACCESS_KEY` and `ELECTRON_S3_SECRET_KEY` environment variables and then run:
+
+    python script/tofinoupload.py
+
+This will upload to S3 into `mozilla/tofino-electron/<revision>`.
