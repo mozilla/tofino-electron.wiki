@@ -1,6 +1,7 @@
 # Build prerequisites
 
 ## Windows
+* Git
 * [Visual Studio 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
 * Python 2.7
 * Node 6
