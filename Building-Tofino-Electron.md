@@ -28,7 +28,11 @@ At this point there will be files modified in `vendor/ffmpeg`. Inspect any added
 
 # Building
 
-Building all of the pieces is straightforward:
+Building all of the pieces is straightforward.  First checkout the `tofino` branch:
+
+    git checkout tofino
+
+Then run:
 
     python script/tofinobuild.py
 
