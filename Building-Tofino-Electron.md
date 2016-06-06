@@ -36,7 +36,7 @@ Then run:
 
     python script/tofinobuild.py
 
-Unfortunately the bootstrap process that Electron uses downloads a LOT of things and fails frequently. You have to start again if a download times out. If the build fails you can manually run the build script, look in the python code to see what to do.
+Unfortunately the bootstrap process that Electron uses downloads a LOT of things and fails frequently. You have to start again if a download times out. If the build fails you can manually run the build script, look in the [tofinobuild.py code](https://github.com/mozilla/tofino-electron/blob/tofino/script/tofinobuild.py) to see what to do.
 
 If you want to upload the results to S3 then you need to set `ELECTRON_S3_BUCKET`, `ELECTRON_S3_ACCESS_KEY` and `ELECTRON_S3_SECRET_KEY` environment variables and then run:
 
