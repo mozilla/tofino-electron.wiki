@@ -3,6 +3,7 @@
 ## Windows
 * Git
 * [Visual Studio 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
+  * You may also need [Microsoft Build Tools 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
 * Python 2.7
 * Node 6
 
