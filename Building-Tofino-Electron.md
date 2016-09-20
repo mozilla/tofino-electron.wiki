@@ -25,8 +25,13 @@ Note that there is a [docker image](https://hub.docker.com/r/mossop/electron-bui
     git checkout tofino
     git rebase v1.x.x
     script/update-ffmpeg.sh
+    git status
 
 At this point there will be files modified in `vendor/ffmpeg`. Inspect any added files for undesired codecs. Any files not needed for the build to complete should be removed. Once the build is completing commit the new ffmpeg code and force push the tofino branch back to github.
+
+    git add vendor/ffmpeg
+    FFMPEG_REVISION=`cat vendor/ffmpeg/FFMPEG_REVISION` git commit -m "Update to ffmpeg revision ${FFMPEG_REVISION}"
+    git push -f origin tofino
 
 # Building
 
